@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_stock_carrier_choice_user,stock.carrier.choice user,model_stock_carrier_choice,stock.group_stock_user,1,1,1,0
+access_stock_carrier_choice_line_user,stock.carrier.choice.line user,model_stock_carrier_choice_line,stock.group_stock_user,1,1,1,0

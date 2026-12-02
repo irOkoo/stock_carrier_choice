@@ -1,0 +1,166 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* stock_carrier_choice
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-02 17:39+0000\n"
+"PO-Revision-Date: 2026-12-02 17:39+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: stock_carrier_choice
+#. odoo-python
+#: code:addons/stock_carrier_choice/wizard/stock_carrier_choice.py:0
+msgid "%(carrier)s cannot ship %(picking)s."
+msgstr "%(carrier)s ne peut pas expédier %(picking)s."
+
+#. module: stock_carrier_choice
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_carrier_choice_line__allowed_carrier_ids
+msgid "Allowed Carrier"
+msgstr "Transporteur autorisé"
+
+#. module: stock_carrier_choice
+#: model:ir.model.fields,help:stock_carrier_choice.field_stock_carrier_choice__carrier_id
+msgid ""
+"Applied to every transfer that has no carrier selected on its own line."
+msgstr "Appliqué à chaque transfert dont la ligne n'a pas de transporteur choisi."
+
+#. module: stock_carrier_choice
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_picking_type__ask_carrier_on_validate
+msgid "Ask Carrier on Validation"
+msgstr "Demander le transporteur à la validation"
+
+#. module: stock_carrier_choice
+#: model_terms:ir.ui.view,arch_db:stock_carrier_choice.view_stock_carrier_choice_form
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: stock_carrier_choice
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_carrier_choice_line__carrier_id
+msgid "Carrier"
+msgstr "Transporteur"
+
+#. module: stock_carrier_choice
+#: model:ir.model,name:stock_carrier_choice.model_stock_carrier_choice_line
+msgid "Carrier Choice Line"
+msgstr "Ligne de choix du transporteur"
+
+#. module: stock_carrier_choice
+#: model:ir.model,name:stock_carrier_choice.model_stock_carrier_choice
+msgid "Carrier Choice on Validation"
+msgstr "Choix du transporteur à la validation"
+
+#. module: stock_carrier_choice
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_carrier_choice__carrier_id
+msgid "Carrier for All"
+msgstr "Transporteur pour tous"
+
+#. module: stock_carrier_choice
+#. odoo-python
+#: code:addons/stock_carrier_choice/wizard/stock_carrier_choice.py:0
+msgid "Choose a carrier for %(picking)s."
+msgstr "Choisissez un transporteur pour %(picking)s."
+
+#. module: stock_carrier_choice
+#. odoo-python
+#: code:addons/stock_carrier_choice/models/stock_picking.py:0
+#: model_terms:ir.ui.view,arch_db:stock_carrier_choice.view_stock_carrier_choice_form
+msgid "Choose the carrier"
+msgstr "Choisir le transporteur"
+
+#. module: stock_carrier_choice
+#: model_terms:ir.ui.view,arch_db:stock_carrier_choice.view_stock_carrier_choice_form
+msgid "Confirm and Validate"
+msgstr "Confirmer et valider"
+
+#. module: stock_carrier_choice
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_carrier_choice_line__partner_id
+msgid "Contact"
+msgstr "Contact"
+
+#. module: stock_carrier_choice
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_carrier_choice__create_uid
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_carrier_choice_line__create_uid
+msgid "Created by"
+msgstr "Créé par"
+
+#. module: stock_carrier_choice
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_carrier_choice__create_date
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_carrier_choice_line__create_date
+msgid "Created on"
+msgstr "Créé le"
+
+#. module: stock_carrier_choice
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_carrier_choice__display_name
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_carrier_choice_line__display_name
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_picking__display_name
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_picking_type__display_name
+msgid "Display Name"
+msgstr "Nom d'affichage"
+
+#. module: stock_carrier_choice
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_carrier_choice__has_several_lines
+msgid "Has Several Lines"
+msgstr "Plusieurs lignes"
+
+#. module: stock_carrier_choice
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_carrier_choice__id
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_carrier_choice_line__id
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_picking__id
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_picking_type__id
+msgid "ID"
+msgstr "ID"
+
+#. module: stock_carrier_choice
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_carrier_choice__write_uid
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_carrier_choice_line__write_uid
+msgid "Last Updated by"
+msgstr "Dernière mise à jour par"
+
+#. module: stock_carrier_choice
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_carrier_choice__write_date
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_carrier_choice_line__write_date
+msgid "Last Updated on"
+msgstr "Dernière mise à jour le"
+
+#. module: stock_carrier_choice
+#: model:ir.model,name:stock_carrier_choice.model_stock_picking_type
+msgid "Picking Type"
+msgstr "Type de transfert"
+
+#. module: stock_carrier_choice
+#: model_terms:ir.ui.view,arch_db:stock_carrier_choice.view_stock_carrier_choice_form
+msgid ""
+"These transfers have no carrier. Choose who ships them, then validation "
+"resumes."
+msgstr "Ces transferts n'ont pas de transporteur. Choisissez qui les expédie, puis la validation reprend."
+
+#. module: stock_carrier_choice
+#: model:ir.model,name:stock_carrier_choice.model_stock_picking
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_carrier_choice_line__picking_id
+msgid "Transfer"
+msgstr "Transfert"
+
+#. module: stock_carrier_choice
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_carrier_choice__line_ids
+msgid "Transfers"
+msgstr "Transferts"
+
+#. module: stock_carrier_choice
+#: model:ir.model.fields,help:stock_carrier_choice.field_stock_picking_type__ask_carrier_on_validate
+msgid ""
+"When an outgoing transfer of this type is validated without carrier nor "
+"tracking reference, ask the operator which carrier ships it."
+msgstr "Lorsqu'un transfert sortant de ce type est validé sans transporteur ni référence de suivi, demander à l'opérateur quel transporteur l'expédie."
+
+#. module: stock_carrier_choice
+#: model:ir.model.fields,field_description:stock_carrier_choice.field_stock_carrier_choice_line__wizard_id
+msgid "Wizard"
+msgstr "Assistant"

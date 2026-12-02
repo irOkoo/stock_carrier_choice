@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_picking_type_form_carrier_choice" model="ir.ui.view">
+        <field name="name">stock.picking.type.form.carrier.choice</field>
+        <field name="model">stock.picking.type</field>
+        <field name="inherit_id" ref="stock_delivery.view_picking_type_form_delivery"/>
+        <field name="arch" type="xml">
+            <field name="print_label" position="after">
+                <field name="ask_carrier_on_validate" invisible="code != 'outgoing'"/>
+            </field>
+        </field>
+    </record>
+</odoo>
